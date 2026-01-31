@@ -1,0 +1,3 @@
+../Core/Src/FS-iA6B.c:12:15:iBus_Check_CHKSUM	4
+../Core/Src/FS-iA6B.c:24:6:iBus_Parsing	1
+../Core/Src/FS-iA6B.c:34:6:FSiA6B_UART1_Initialization	3

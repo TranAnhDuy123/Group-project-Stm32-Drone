@@ -1,0 +1,4 @@
+../Core/Src/debug_uart.c:11:6:DBG_UART_Init	16	static
+../Core/Src/debug_uart.c:16:6:DBG_UART_Send	24	static
+../Core/Src/debug_uart.c:24:6:DBG_UART_SendLine	16	static
+../Core/Src/debug_uart.c:30:6:DBG_UART_Sendf	208	static

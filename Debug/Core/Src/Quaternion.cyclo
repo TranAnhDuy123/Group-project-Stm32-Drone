@@ -1,0 +1,5 @@
+../Core/Src/Quaternion.c:23:6:IMUQuat_Init	1
+../Core/Src/Quaternion.c:30:6:IMUQuat_GetEuler	6
+../Core/Src/Quaternion.c:49:6:IMUQuat_Update	2
+../Core/Src/Quaternion.c:130:6:Quaternion_Update	1
+../Core/Src/Quaternion.c:151:7:invSqrt	1

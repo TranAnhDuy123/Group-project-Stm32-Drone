@@ -1,0 +1,11 @@
+../Core/Inc/dshot.h:66:24:DShot_ThrottleConvert	16	static
+../Core/Src/dshot.c:32:17:dshot_get_hz	16	static
+../Core/Src/dshot.c:42:17:dshot_prepare_packet	32	static
+../Core/Src/dshot.c:61:13:dshot_fill_buffer	24	static
+../Core/Src/dshot.c:76:6:HAL_DMA_XferCpltCallback	16	static
+../Core/Src/dshot.c:92:13:dshot_send_dma	8	static
+../Core/Src/dshot.c:132:6:DShot_Init	24	static
+../Core/Src/dshot.c:166:6:DShot_Write	24	static
+../Core/Src/dshot.c:174:6:DShot_WriteThrottle	24	static
+../Core/Src/dshot.c:182:6:DShot_Stop	8	static
+../Core/Src/dshot.c:190:6:DShot_Arm	16	static

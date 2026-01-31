@@ -1,0 +1,6 @@
+../Core/Src/oneshot.c:23:6:OneShot_Init	16	static
+../Core/Src/oneshot.c:42:6:OneShot_WriteTicks	16	static
+../Core/Src/oneshot.c:50:6:OneShot_SetThrottle	16	static
+../Core/Src/oneshot.c:58:6:OneShot_Stop	4	static
+../Core/Src/oneshot.c:65:6:OneShot_Arm	8	static
+../Core/Src/oneshot.c:70:6:OneShot_CalibrateESC	8	static

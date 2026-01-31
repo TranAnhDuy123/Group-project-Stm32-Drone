@@ -1,0 +1,11 @@
+../Core/Inc/dshot.h:66:24:DShot_ThrottleConvert	3
+../Core/Src/dshot.c:32:17:dshot_get_hz	3
+../Core/Src/dshot.c:42:17:dshot_prepare_packet	3
+../Core/Src/dshot.c:61:13:dshot_fill_buffer	3
+../Core/Src/dshot.c:76:6:HAL_DMA_XferCpltCallback	5
+../Core/Src/dshot.c:92:13:dshot_send_dma	1
+../Core/Src/dshot.c:132:6:DShot_Init	1
+../Core/Src/dshot.c:166:6:DShot_Write	1
+../Core/Src/dshot.c:174:6:DShot_WriteThrottle	1
+../Core/Src/dshot.c:182:6:DShot_Stop	1
+../Core/Src/dshot.c:190:6:DShot_Arm	2
